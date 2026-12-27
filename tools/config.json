@@ -1,0 +1,33 @@
+{
+ "n": 5046,
+ "name": "Digital Colouring Organizer",
+ "function": "digital colouring organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff79c6",
+ "layout": "panel",
+ "port": 50460,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (coloured pages)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"44\" r=\"20\" fill=\"#ff79c6\" opacity=\"0.55\"/><circle cx=\"76\" cy=\"44\" r=\"20\" fill=\"#ff79c6\" opacity=\"0.3\"/><circle cx=\"60\" cy=\"72\" r=\"20\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\"/><path d=\"M30 104 h60\" stroke=\"#ff79c6\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
